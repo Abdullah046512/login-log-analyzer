@@ -1,0 +1,41 @@
+=================================================================
+       LOGIN ATTEMPT ANALYZER REPORT
+=================================================================
+
+Total Logs       : 6
+Failed Attempts  : 5
+Successful Login : 1
+Unique Users     : 3
+Unique IPs       : 1
+Suspicious IPs   : 1
+Success After Failures Alerts: 1
+Detection Limit  : 3
+
+USER REPORTS
+-----------------------------------------------------------------
+admin: Failed=3, Successful=1
+root: Failed=1, Successful=0
+test: Failed=1, Successful=0
+
+IP ANALYSIS
+-----------------------------------------------------------------
+192.0.2.10: Failed=5, Successful=1, Status=SUSPICIOUS
+
+SUCCESS AFTER FAILURES ALERTS
+-----------------------------------------------------------------
+IP: 192.0.2.10 | User: admin | Previous failures: 5 | Time: Dec 7 10:15:25
+
+SECURITY ALERTS
+-----------------------------------------------------------------
+ALERT: 192.0.2.10 has 5 failed attempts
+
+COMPLETE LOGIN EVENTS
+-----------------------------------------------------------------
+User: admin | IP: 192.0.2.10 | Status: FAILED | Time: Dec 7 10:15:01
+User: admin | IP: 192.0.2.10 | Status: FAILED | Time: Dec 7 10:15:05
+User: root | IP: 192.0.2.10 | Status: FAILED | Time: Dec 7 10:15:09
+User: test | IP: 192.0.2.10 | Status: FAILED | Time: Dec 7 10:15:13
+User: admin | IP: 192.0.2.10 | Status: FAILED | Time: Dec 7 10:15:17
+User: admin | IP: 192.0.2.10 | Status: SUCCESSFUL | Time: Dec 7 10:15:25
+
+END OF REPORT

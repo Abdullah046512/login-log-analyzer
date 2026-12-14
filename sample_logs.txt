@@ -1,0 +1,6 @@
+Dec 7 10:15:01 server sshd: Failed password for admin from 192.0.2.10 port 5001 ssh2
+Dec 7 10:15:05 server sshd: Failed password for admin from 192.0.2.10 port 5002 ssh2
+Dec 7 10:15:09 server sshd: Failed password for root from 192.0.2.10 port 5003 ssh2
+Dec 7 10:15:13 server sshd: Failed password for test from 192.0.2.10 port 5004 ssh2
+Dec 7 10:15:17 server sshd: Failed password for admin from 192.0.2.10 port 5005 ssh2
+Dec 7 10:15:25 server sshd: Accepted password for admin from 192.0.2.10 port 5006 ssh2
